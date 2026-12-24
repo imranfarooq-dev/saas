@@ -1,3 +1,7 @@
+# saas
+
+[![CI](https://github.com/imranfarooq-dev/saas/actions/workflows/ci.yml/badge.svg)](https://github.com/imranfarooq-dev/saas/actions/workflows/ci.yml)
+
 A modular **NestJS** backend for a SaaS platform using **Prisma**, **PostgreSQL**, **Redis**, and JWT-based authentication. Supports **user management**, **admin roles**, and **role-based access control**.
 
 ---
