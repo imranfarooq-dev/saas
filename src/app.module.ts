@@ -3,9 +3,10 @@ import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
 import { PrismaModule } from './prisma/prisma.module';
 import { RedisModule } from './redis/redis.module';
+import { HealthModule } from './health/health.module';
 
 @Module({
-  imports: [PrismaModule, RedisModule, UsersModule, AuthModule],
+  imports: [PrismaModule, RedisModule, UsersModule, AuthModule, HealthModule],
 })
 export class AppModule {}
 // Change for commit 18 on 10/01/2025 01:25:54
