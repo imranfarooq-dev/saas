@@ -5,9 +5,11 @@ import { PrismaModule } from './prisma/prisma.module';
 import { RedisModule } from './redis/redis.module';
 import { HealthModule } from './health/health.module';
 import { ConfigModule } from '@nestjs/config';
+import { AppController } from './app.controller';
 
 @Module({
   imports: [ConfigModule.forRoot({ isGlobal: true }), PrismaModule, RedisModule, UsersModule, AuthModule, HealthModule],
+  controllers: [AppController],
 })
 export class AppModule {}
 // Change for commit 18 on 10/01/2025 01:25:54
